@@ -1,4 +1,4 @@
-# Contributor License Agreement (v1.0)
+# Contributor License Agreement (v1.1)
 
 This Contributor License Agreement ("Agreement") is between You and the
 Project Owner.
@@ -10,7 +10,7 @@ https://github.com/QuantumDevTeam/.github/blob/master/licensing/NOTICE.
 
 "Project" means the project identified in that NOTICE, together with every
 repository, module, tool, asset and documentation published under the
-QuantumDevTeam name, including StellarEngine and QuantumHub.
+QuantumDevTeam name, whether public or private.
 
 "Contribution" means any code, documentation, asset, configuration, patch,
 pull request or other material You submit to the Project or to any other
@@ -74,11 +74,19 @@ Contribution. Contributions are provided "as is", without warranties.
 
 ## 6. Acceptance and records
 
-You accept this Agreement by signing it through the Project's CLA check on a
-pull request. The parties agree that the CLA bot's record, containing Your
-GitHub username, the time of acceptance and the version of this Agreement, is a
-simple electronic signature and evidence of Your acceptance. A pull request from
-a contributor who has not signed is not eligible for merge.
+You accept this Agreement in either of these ways:
+
+- by signing it through the Project's CLA check on a pull request. The parties
+  agree that the CLA bot's record, containing Your GitHub username, the time of
+  acceptance and the version of this Agreement, is a simple electronic
+  signature and evidence of Your acceptance; or
+- by sending the Project Owner a written statement that names You and this
+  version of the Agreement and says that You accept it: an e-mail, or a signed
+  paper, scan or PDF. The statement is Your signature and evidence of Your
+  acceptance.
+
+A pull request from a contributor who has not accepted this Agreement is not
+eligible for merge.
 
 ## 7. Future entity
 
@@ -89,7 +97,7 @@ and agree to sign any confirmatory documents reasonably requested.
 
 ## 8. Version
 
-This is version 1.0 of the Agreement. It applies to Contributions submitted
+This is version 1.1 of the Agreement. It applies to Contributions submitted
 while it is the current version. A new version applies only to Contributions
 submitted after it is published.
 
@@ -100,9 +108,9 @@ held invalid or unenforceable, the parties intend the broadest enforceable
 licence consistent with its purpose, and You agree to cooperate to execute any
 further documents needed to give effect to it. No waiver is effective unless
 in writing. This Agreement does not create a partnership, joint venture or
-employment relationship. It is governed by the laws of the Russian Federation.
+employment relationship.
 
 ---
 
-Draft v1.0. Not legal advice. The final text should be reviewed by an IP/IT
+Draft v1.1. Not legal advice. The final text should be reviewed by an IP/IT
 lawyer before it is used to accept external contributions.
