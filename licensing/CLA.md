@@ -109,8 +109,3 @@ licence consistent with its purpose, and You agree to cooperate to execute any
 further documents needed to give effect to it. No waiver is effective unless
 in writing. This Agreement does not create a partnership, joint venture or
 employment relationship.
-
----
-
-Draft v1.1. Not legal advice. The final text should be reviewed by an IP/IT
-lawyer before it is used to accept external contributions.
